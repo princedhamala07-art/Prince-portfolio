@@ -8,17 +8,22 @@
 .floating-chip{z-index:3}
 @media(max-width:650px){.profile-photo{width:155px;height:210px;right:12px;top:15px}.code-card{margin-top:100px;margin-left:-25px;width:min(330px,90%)}}
 
+/* FINAL PHOTO VISIBILITY FIX */
+.hero-visual {
+    isolation: isolate;
+}
+
 .profile-photo {
-    position: absolute;
-    z-index: 4 !important;
+    position: absolute !important;
+    z-index: 3 !important;
 }
 
 .code-card {
     position: relative;
-    z-index: 1 !important;
+    z-index: 2 !important;
 }
 
 .floating-chip {
-    position: relative;
-    z-index: 5 !important;
+    position: absolute;
+    z-index: 4 !important;
 }
