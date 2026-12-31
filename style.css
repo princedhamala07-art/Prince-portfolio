@@ -7,3 +7,18 @@
 .code-card{z-index:2;margin-top:90px;margin-left:-55px}
 .floating-chip{z-index:3}
 @media(max-width:650px){.profile-photo{width:155px;height:210px;right:12px;top:15px}.code-card{margin-top:100px;margin-left:-25px;width:min(330px,90%)}}
+
+.profile-photo {
+    position: absolute;
+    z-index: 4 !important;
+}
+
+.code-card {
+    position: relative;
+    z-index: 1 !important;
+}
+
+.floating-chip {
+    position: relative;
+    z-index: 5 !important;
+}
